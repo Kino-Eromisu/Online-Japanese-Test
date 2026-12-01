@@ -1,0 +1,42 @@
+﻿{
+  "id": "./",
+  "name": "老北头 · JLPT 日语刷词器",
+  "short_name": "老北头",
+  "description": "N5～N1 日语词汇刷词器：看中文选日语，或看日语选中文；含 154 道真题、五十音、图片拼写、Lemon、读音题、错题本与中文例句。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f4efe4",
+  "theme_color": "#243b53",
+  "categories": ["education", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
+
+
+
+
+

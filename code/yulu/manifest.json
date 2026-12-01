@@ -1,0 +1,8 @@
+{
+  "note": "本文件由 tools/build-yulu-corpus.py 生成；页面联网时会按这里的文件名读取语录。",
+  "files": [
+    "GLaDOS语录.txt",
+    "GlaDOS+老北头.txt",
+    "老北头语录.txt"
+  ]
+}
